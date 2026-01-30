@@ -1,0 +1,7 @@
+name: OnixModuleControl-AR
+version: 1.0.0
+aquarelay: 1.0.0
+author: xRookieFight
+website: https://www.aquarelay.dev
+description: "An implementation of OMC in AquaRelay"
+main: xRookieFight\OMC\OMC

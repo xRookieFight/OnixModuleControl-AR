@@ -1,0 +1,28 @@
+# OnixModuleControl-AR Configuration
+# You can find a list of modules here: https://github.com/OnixClient/translations/blob/main/client/languages/en_US.lang
+
+# Server name that will be shown in Onix Client UI
+server_name: "Server Name"
+
+# Optional
+notification_message: ""
+
+blocked_modules:
+  module.hitboxes.name:
+    block: true
+    restriction_reason: "Wear your glasses instead."
+
+  module.double_click_prevent.name:
+    force_enable: true
+    restriction_reason: "High CPS is not allowed on this server."
+    settings:
+      module.double_click_prevent.setting.limit_left_click.name:
+        value: true
+      module.double_click_prevent.setting.left_max.name:
+        max: 17
+
+module_settings:
+  module.environment_changer.name:
+    settings:
+      module.environment_changer.setting.gamma.name:
+        max: 3
