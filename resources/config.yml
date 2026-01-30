@@ -4,6 +4,9 @@
 # Server name that will be shown in Onix Client UI
 server_name: "Server Name"
 
+# Onix client header
+onix_header: "onix_client_event:restrict_features"
+
 # Optional
 notification_message: ""
 
