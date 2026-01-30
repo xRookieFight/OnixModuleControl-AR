@@ -2,7 +2,6 @@
 
 namespace xRookieFight\OMC;
 
-use aquarelay\event\Listener;
 use aquarelay\plugin\Plugin;
 use aquarelay\utils\InstanceTrait;
 
@@ -97,3 +96,4 @@ class OMC extends Plugin
 	}
 
 }
+
