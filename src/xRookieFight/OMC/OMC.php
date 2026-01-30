@@ -6,7 +6,7 @@ use aquarelay\event\Listener;
 use aquarelay\plugin\Plugin;
 use aquarelay\utils\InstanceTrait;
 
-class OMC extends Plugin implements Listener
+class OMC extends Plugin
 {
 
 	use InstanceTrait;
@@ -95,4 +95,5 @@ class OMC extends Plugin implements Listener
 			$module["restriction_reason"] = $data["restriction_reason"];
 		}
 	}
+
 }
